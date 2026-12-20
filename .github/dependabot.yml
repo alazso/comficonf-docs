@@ -14,6 +14,9 @@ updates:
       # @types/node follows the Node 24 base image of the Dockerfile.
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # fumadocs-mdx 16 removed the Config API, the generated .source entries and dynamic mode that this site uses.
+      - dependency-name: "fumadocs-mdx"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
