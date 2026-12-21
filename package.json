@@ -10,11 +10,11 @@
     "postinstall": "fumadocs-mdx"
   },
   "dependencies": {
-    "fumadocs-core": "16.20.5",
+    "fumadocs-core": "17.0.1",
     "fumadocs-mdx": "15.6.6",
-    "fumadocs-ui": "16.20.5",
-    "lucide-react": "1.91.0",
-    "next": "16.5.1",
+    "fumadocs-ui": "17.0.1",
+    "lucide-react": "1.94.0",
+    "next": "16.5.3",
     "next-themes": "0.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -29,6 +29,6 @@
     "@types/react-dom": "19.3.0",
     "postcss": "8.5.35",
     "tailwindcss": "4.3.5",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   }
 }
